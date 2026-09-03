@@ -1,0 +1,1 @@
+{"version":"7.0.2","root":["./vite.config.ts","./src/app.tsx","./src/main.tsx"],"packageJsons":["./package.json"]}

@@ -1,0 +1,103 @@
+// @ts-expect-error CSS is loaded as a side effect by the bundler.
+import './Greeting.css'
+
+function Greeting() {
+  return (
+    <section className="greeting-section">
+      <div className="greeting-glow greeting-glow-one" />
+      <div className="greeting-glow greeting-glow-two" />
+
+      <div className="greeting-container">
+        <div className="greeting-content">
+
+          <div className="greeting-badge">
+            <span>✦</span>
+            GOOD TO SEE YOU
+          </div>
+
+          <div className="greeting-main">
+
+            <div className="greeting-left">
+              <p className="greeting-small">HELLO, I'M</p>
+
+              <h1>
+                AKASH <span>B</span>
+              </h1>
+
+              <h2>JAVA FULL STACK DEVELOPER</h2>
+
+              <p className="greeting-description">
+                I design and develop scalable, high-performance digital
+                solutions using modern technologies and clean architecture.
+              </p>
+
+              <div className="greeting-availability">
+                <span className="availability-dot" />
+                AVAILABLE FOR OPPORTUNITIES &amp; COLLABORATION
+              </div>
+
+              <div className="greeting-tech">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>React</span>
+                <span>SQL</span>
+                <span>REST APIs</span>
+              </div>
+
+              <div className="greeting-actions">
+                <button className="greeting-primary">
+                  EXPLORE PORTFOLIO
+                  <span>→</span>
+                </button>
+
+                <button className="greeting-secondary">
+                  DOWNLOAD RESUME
+                  <span>↓</span>
+                </button>
+
+                <button className="greeting-contact">
+                  CONTACT
+                </button>
+              </div>
+            </div>
+
+            <div className="greeting-right">
+              <div className="profile-frame">
+                <div className="profile-ring" />
+
+                <div className="profile-placeholder">
+                   <img
+                    src="/images/profile/akash.png"
+                      alt="Akash B"
+                      />
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div className="greeting-socials">
+            <a href="https://github.com/akash16-02" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+
+            <span>•</span>
+
+            <a href="https://www.linkedin.com/in/akash162" target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
+
+            <span>•</span>
+
+            <a href="mailto:akash1602@gmail.com">
+              Email
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export default Greeting
