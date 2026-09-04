@@ -1,7 +1,11 @@
 // @ts-expect-error CSS is loaded as a side effect by the bundler.
 import './Greeting.css'
 
-function Greeting() {
+type GreetingProps = {
+  onExplore: () => void
+}
+
+function Greeting({ onExplore }: GreetingProps) {
   return (
     <section className="greeting-section">
       <div className="greeting-glow greeting-glow-one" />
@@ -45,7 +49,7 @@ function Greeting() {
               </div>
 
               <div className="greeting-actions">
-                <button className="greeting-primary">
+                <button className="greeting-primary" onClick={onExplore}>
                   EXPLORE PORTFOLIO
                   <span>→</span>
                 </button>
@@ -67,7 +71,7 @@ function Greeting() {
 
                 <div className="profile-placeholder">
                    <img
-                    src="/images/profile/akash.png"
+                    src="/images/profile/akash.jpg"
                       alt="Akash B"
                       />
                 </div>
