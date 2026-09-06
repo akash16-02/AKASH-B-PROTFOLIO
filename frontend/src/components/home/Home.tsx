@@ -22,12 +22,16 @@ type NavItem = {
 
 const navItems: NavItem[] = [
   { label: "HOME", id: "home" },
-  { label: "ABOUT", id: "about" },
   { label: "SKILLS", id: "skills" },
   { label: "PROJECTS", id: "projects" },
+  { label: "ACADEMICS", id: "academics" },
+  { label: "ROLES", id: "roles" },
   { label: "EXPERIENCE", id: "experience" },
+  { label: "CLIENTS", id: "clients" },
+  { label: "SERVICES", id: "services" },
   { label: "REVIEWS", id: "reviews" },
   { label: "CONTACT", id: "contact" },
+  { label: "ABOUT", id: "about" },
 ];
 
 const technologies = [
