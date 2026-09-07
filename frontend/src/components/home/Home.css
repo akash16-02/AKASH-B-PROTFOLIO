@@ -130,32 +130,36 @@
 ========================================================= */
 
 .home-navbar {
-  position: absolute;
-
-  top: 0;
-  left: 0;
-  right: 0;
-
-  height: 82px;
-
-  padding: 0 5vw;
-
+  position: fixed;
+  top: 18px;
+  left: 5%;
+  right: 5%;
+  width: 90%;
+  height: 64px;
+  padding: 0 22px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  z-index: 10000;
+  background: linear-gradient(135deg, rgba(7,15,27,0.88), rgba(10,18,32,0.72), rgba(17,15,35,0.78));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(120,220,255,0.20);
+  clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);
+  box-shadow: 0 14px 45px rgba(0,0,0,0.32), 0 0 25px rgba(34,211,238,0.035), inset 0 1px 0 rgba(255,255,255,0.07);
+  transition: transform 0.2s ease, opacity 0.15s ease;
+}
 
-  z-index: 500;
+.home-navbar.navbar-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
 
-  background:
-    linear-gradient(
-      180deg,
-      rgba(5, 7, 13, 0.94),
-      rgba(5, 7, 13, 0.48),
-      transparent
-    );
-
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+.home-navbar.navbar-hidden {
+  transform: translateY(-130%);
+  opacity: 0;
+  pointer-events: none;
 }
 
 
@@ -579,13 +583,12 @@
 
   .home-navbar {
     position: fixed;
-
-    top: 0;
-    left: 0;
-    right: 0;
-
-    height: 68px;
-
+    top: 12px;
+    left: 14px;
+    right: 14px;
+    width: auto;
+    height: 60px;
+    padding: 0 14px;
     z-index: 10000;
   }
 
@@ -3296,4 +3299,25 @@
     transition-duration: 0.01ms !important;
   }
 
+}
+.home-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.home-brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  display: block;
+}
+
+.home-brand span {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #f5f8fa;
+  white-space: nowrap;
 }

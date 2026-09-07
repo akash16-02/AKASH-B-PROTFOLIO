@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowDown,
   ArrowUpRight,
@@ -74,6 +74,33 @@ const approach = [
 
 function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [showNavbar, setShowNavbar] = useState(true);
+
+  useEffect(() => {
+    let scrollTimer: ReturnType<typeof setTimeout>;
+
+    const handleScroll = () => {
+      if (window.scrollY <= 20) {
+        setShowNavbar(true);
+        clearTimeout(scrollTimer);
+        return;
+      }
+
+      setShowNavbar(false);
+      clearTimeout(scrollTimer);
+
+      scrollTimer = setTimeout(() => {
+        setShowNavbar(true);
+      }, 180);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      clearTimeout(scrollTimer);
+    };
+  }, []);
 
   const scrollToSection = (id: string) => {
     setMenuOpen(false);
@@ -94,13 +121,19 @@ function Home() {
           NAVBAR
       ===================================================== */}
 
-      <nav className="home-navbar">
+      <nav
+        className={`home-navbar ${
+          showNavbar ? "navbar-visible" : "navbar-hidden"
+        }`}
+      >
         <button
           className="home-brand"
           onClick={() => scrollToSection("home")}
           aria-label="Go to home"
         >
-          <span className="brand-box">AB</span>
+          <div className="home-brand">
+          <img src="./public/logo.png" alt="AB - Akash B" />
+             </div>
           <span className="brand-text">AKASH B</span>
         </button>
 
