@@ -53,11 +53,22 @@ function Greeting({ onExplore }: GreetingProps) {
                   EXPLORE PORTFOLIO
                   <span>→</span>
                 </button>
-
-                <button className="greeting-secondary">
-                  DOWNLOAD RESUME
+                 <button
+                 type="button"
+                 className="greeting-secondary"
+                 onClick={() => {
+                  const link = document.createElement("a");
+                   link.href = "./public/AKASH-B-Resume.pdf";
+                   link.download = "AKASH-B-Resume.pdf";
+                   document.body.appendChild(link);
+                   link.click();
+                   document.body.removeChild(link);
+                   }}
+                   >
+                   DOWNLOAD RESUME   
                   <span>↓</span>
-                </button>
+                   </button>
+                
 
                 <button className="greeting-contact">
                   CONTACT

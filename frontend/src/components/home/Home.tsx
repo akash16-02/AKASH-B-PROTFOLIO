@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Skills from "../skills/Skills";
 import {
   ArrowDown,
   ArrowUpRight,
@@ -550,6 +551,7 @@ function Home() {
           </div>
         </div>
       </section>
+      <Skills />
     </main>
   );
 }
