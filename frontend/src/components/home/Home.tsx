@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Skills from "../skills/Skills";
+import Projects from "../projects/Projects";
 import {
   ArrowDown,
   ArrowUpRight,
@@ -310,11 +311,7 @@ function Home() {
             PURPOSE.
           </h2>
 
-          <p>
-            Focused on practical software development,
-            structured architecture and meaningful digital
-            experiences.
-          </p>
+          
         </div>
 
         <div className="expertise-grid">
@@ -419,11 +416,7 @@ function Home() {
             BUILD. REFINE.
           </h2>
 
-          <p>
-            Every solution starts with understanding the
-            problem, shaping the architecture and refining
-            the implementation.
-          </p>
+       
         </div>
 
         <div className="approach-track">
@@ -453,105 +446,8 @@ function Home() {
         </div>
       </section>
 
-      {/* =====================================================
-          SELECTED PROJECTS
-      ===================================================== */}
-
-      <section
-        id="projects"
-        className="home-section projects-section"
-      >
-        <div className="section-heading">
-          <span className="section-kicker">
-            SELECTED PROJECTS
-          </span>
-
-          <h2>
-            REAL APPLICATIONS.
-            <br />
-            REAL IMPLEMENTATION.
-          </h2>
-
-          <p>
-            Projects will be presented here using actual
-            project data, media and verified implementation
-            details.
-          </p>
-        </div>
-
-        <div className="projects-frame">
-          <div className="project-placeholder">
-            <div className="project-placeholder-glow" />
-
-            <div className="project-placeholder-content">
-              <Sparkles size={22} />
-
-              <h3>
-                PROJECTS
-                <br />
-                COMING TO LIFE.
-              </h3>
-
-              <p>
-                Explore the complete project collection,
-                technical implementations, media and
-                verified project details.
-              </p>
-
-              <button
-                className="project-button"
-                onClick={() =>
-                  scrollToSection("projects")
-                }
-              >
-                VIEW PROJECTS
-                <ArrowUpRight size={15} />
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* =====================================================
-          FINAL CTA
-      ===================================================== */}
-
-      <section
-        id="home-cta"
-        className="home-section final-cta-section"
-      >
-        <div className="cta-glow" />
-
-        <div className="cta-content">
-          <span className="section-kicker">
-            NEXT STEP
-          </span>
-
-          <h2>
-            LET&apos;S BUILD
-            <br />
-            WHAT&apos;S NEXT.
-          </h2>
-
-          <p>
-            Have an idea, product or opportunity? Let&apos;s
-            create something meaningful.
-          </p>
-
-          <button
-            className="cta-button"
-            onClick={() => scrollToSection("contact")}
-          >
-            START A CONVERSATION
-            <ArrowUpRight size={16} />
-          </button>
-
-          <div className="cta-bottom">
-            JAVA • FULL STACK • ENGINEERING
-          </div>
-        </div>
-      </section>
       <Skills />
+      <Projects />
     </main>
   );
 }
