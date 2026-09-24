@@ -16,6 +16,7 @@ import {
 // The stylesheet is handled by the bundler and has no TypeScript module declaration.
 // @ts-expect-error CSS side-effect imports are not typed by TypeScript.
 import "./Home.css";
+import Academics from "../academics/Academics";
 
 type NavItem = {
   label: string;
@@ -448,6 +449,7 @@ function Home() {
 
       <Skills />
       <Projects />
+      <Academics/>
     </main>
   );
 }

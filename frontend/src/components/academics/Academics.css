@@ -1,0 +1,2669 @@
+/* =========================================================
+   ACADEMICS — ULTRA PREMIUM 10X CSS
+   Palette:
+   Blue    #3B82F6
+   Cyan    #22D3EE
+   Purple  #A78BFA
+   Yellow  #FACC15
+   Green   #34D399
+   ========================================================= */
+
+
+/* =========================================================
+   ROOT SECTION
+   ========================================================= */
+
+.academics-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  color: #f8fafc;
+
+  background:
+    radial-gradient(
+      700px 500px at -5% 5%,
+      rgba(59, 130, 246, 0.14),
+      transparent 68%
+    ),
+    radial-gradient(
+      650px 500px at 105% 15%,
+      rgba(167, 139, 250, 0.13),
+      transparent 68%
+    ),
+    radial-gradient(
+      600px 450px at 55% 100%,
+      rgba(52, 211, 153, 0.08),
+      transparent 68%
+    ),
+    radial-gradient(
+      450px 350px at 85% 75%,
+      rgba(250, 204, 21, 0.055),
+      transparent 68%
+    ),
+    linear-gradient(
+      135deg,
+      #02050b 0%,
+      #030812 42%,
+      #050914 100%
+    );
+}
+
+
+/* =========================================================
+   BACKGROUND LAYER
+   ========================================================= */
+
+.academics-background {
+  position: absolute;
+  inset: 0;
+
+  z-index: -3;
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   GRID / MESH
+   ========================================================= */
+
+.academics-mesh {
+  position: absolute;
+  inset: 0;
+
+  opacity: 0.7;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.026) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.026) 1px,
+      transparent 1px
+    );
+
+  background-size:
+    70px 70px;
+
+  mask-image:
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      black 12%,
+      black 82%,
+      transparent 100%
+    );
+
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      black 12%,
+      black 82%,
+      transparent 100%
+    );
+}
+
+
+/* =========================================================
+   COLOR AURAS
+   ========================================================= */
+
+.academic-glow {
+  position: absolute;
+
+  width: 430px;
+  height: 430px;
+
+  border-radius: 50%;
+
+  filter: blur(120px);
+
+  pointer-events: none;
+
+  opacity: 0.32;
+
+  animation:
+    academicGlowFloat 14s ease-in-out infinite alternate;
+}
+
+
+.glow-violet {
+  top: -120px;
+  left: -170px;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(167, 139, 250, 0.30),
+      transparent 70%
+    );
+}
+
+
+.glow-orange {
+  top: 27%;
+  right: -180px;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(250, 204, 21, 0.17),
+      transparent 70%
+    );
+
+  animation-delay: -4s;
+}
+
+
+.glow-green {
+  bottom: 10%;
+  left: 5%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(52, 211, 153, 0.18),
+      transparent 70%
+    );
+
+  animation-delay: -8s;
+}
+
+
+.glow-pink {
+  bottom: -170px;
+  right: 15%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(59, 130, 246, 0.20),
+      transparent 70%
+    );
+
+  animation-delay: -11s;
+}
+
+
+/* =========================================================
+   WATERMARK
+   ========================================================= */
+
+.academic-watermark {
+  position: absolute;
+
+  top: 24%;
+  left: -5%;
+
+  font-size:
+    clamp(
+      7rem,
+      17vw,
+      17rem
+    );
+
+  font-weight: 950;
+
+  letter-spacing: -0.10em;
+  line-height: 0.78;
+
+  white-space: nowrap;
+
+  user-select: none;
+
+  color:
+    rgba(255, 255, 255, 0.015);
+
+  transform:
+    rotate(-4deg);
+
+  text-shadow:
+    0 0 80px rgba(59, 130, 246, 0.025);
+}
+
+
+/* =========================================================
+   CONTAINER
+   ========================================================= */
+
+.academics-container {
+  position: relative;
+
+  width:
+    min(
+      1380px,
+      calc(100% - 64px)
+    );
+
+  margin: 0 auto;
+
+  padding:
+    125px 0
+    115px;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.academics-header {
+  position: relative;
+
+  max-width: 920px;
+
+  margin:
+    0 auto
+    95px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   EYEBROW
+   ========================================================= */
+
+.academics-eyebrow {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+
+  color: #22d3ee;
+
+  font-size: 9px;
+  font-weight: 950;
+
+  letter-spacing: 0.38em;
+
+  text-transform: uppercase;
+}
+
+
+.academics-eyebrow span {
+  position: relative;
+
+  width: 40px;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #22d3ee
+    );
+
+  box-shadow:
+    0 0 12px
+    rgba(34, 211, 238, 0.65);
+}
+
+
+.academics-eyebrow span:last-child {
+  background:
+    linear-gradient(
+      90deg,
+      #22d3ee,
+      transparent
+    );
+}
+
+
+/* =========================================================
+   MAIN TITLE
+   ========================================================= */
+
+.academics-title {
+  display: flex;
+  flex-direction: column;
+
+  margin:
+    30px 0 0;
+
+  font-size:
+    clamp(
+      4rem,
+      8.5vw,
+      8.8rem
+    );
+
+  font-weight: 250;
+
+  letter-spacing: -0.085em;
+
+  line-height: 0.79;
+}
+
+
+.academics-title span {
+  position: relative;
+
+  color: #f8fafc;
+
+  text-shadow:
+    0 8px 45px
+    rgba(255, 255, 255, 0.045);
+}
+
+
+.academics-title strong {
+  position: relative;
+
+  font-weight: 950;
+
+  background:
+    linear-gradient(
+      105deg,
+      #3b82f6 0%,
+      #22d3ee 23%,
+      #a78bfa 46%,
+      #facc15 72%,
+      #34d399 100%
+    );
+
+  background-size: 240% 100%;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+
+  animation:
+    academicTitleFlow
+    9s
+    ease-in-out
+    infinite;
+}
+
+
+/* =========================================================
+   TITLE LIGHT
+   ========================================================= */
+
+.academics-title strong::after {
+  content: "";
+
+  position: absolute;
+
+  left: 5%;
+  right: 5%;
+  bottom: -12px;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #3b82f6,
+      #22d3ee,
+      #a78bfa,
+      #facc15,
+      #34d399,
+      transparent
+    );
+
+  opacity: 0.35;
+
+  filter:
+    blur(1px);
+}
+
+
+/* =========================================================
+   TAGLINE
+   ========================================================= */
+
+.academics-tagline {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 12px 28px;
+
+  margin-top: 38px;
+
+  font-size: 12px;
+  font-weight: 900;
+
+  letter-spacing: 0.11em;
+
+  text-transform: uppercase;
+}
+
+
+.academics-tagline span {
+  color: #60a5fa;
+
+  text-shadow:
+    0 0 18px
+    rgba(59, 130, 246, 0.20);
+}
+
+
+.academics-tagline b {
+  color: #a78bfa;
+
+  text-shadow:
+    0 0 18px
+    rgba(167, 139, 250, 0.20);
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.academics-description {
+  max-width: 690px;
+
+  margin:
+    26px auto
+    0;
+
+  color: #8999aa;
+
+  font-size: 14px;
+
+  line-height: 1.9;
+
+  letter-spacing: 0.015em;
+}
+
+
+/* =========================================================
+   FEATURED EDUCATION
+   ========================================================= */
+
+.academic-feature {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    100px
+    minmax(0, 1fr)
+    auto;
+
+  align-items: center;
+
+  gap: 38px;
+
+  min-height: 310px;
+
+  padding: 52px;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.085);
+
+  border-radius: 34px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(59, 130, 246, 0.09),
+      rgba(34, 211, 238, 0.025) 32%,
+      rgba(167, 139, 250, 0.065) 64%,
+      rgba(52, 211, 153, 0.025)
+    ),
+    rgba(3, 8, 16, 0.86);
+
+  backdrop-filter:
+    blur(30px)
+    saturate(145%);
+
+  -webkit-backdrop-filter:
+    blur(30px)
+    saturate(145%);
+
+  box-shadow:
+    0 35px 100px
+    rgba(0, 0, 0, 0.46),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.065),
+
+    inset 0 -1px
+    rgba(0, 0, 0, 0.5);
+
+  transition:
+    transform 0.5s
+    cubic-bezier(0.22, 1, 0.36, 1),
+
+    border-color 0.45s ease,
+
+    box-shadow 0.45s ease;
+}
+
+
+/* =========================================================
+   FEATURE OUTER LIGHT
+   ========================================================= */
+
+.academic-feature::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: inherit;
+
+  padding: 1px;
+
+  background:
+    linear-gradient(
+      115deg,
+      rgba(59, 130, 246, 0.35),
+      transparent 24%,
+      transparent 65%,
+      rgba(167, 139, 250, 0.20),
+      rgba(52, 211, 153, 0.25)
+    );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0)
+    content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+
+  mask-composite: exclude;
+
+  opacity: 0.55;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   FEATURE HOVER
+   ========================================================= */
+
+.academic-feature:hover {
+  transform:
+    translateY(-9px);
+
+  border-color:
+    rgba(34, 211, 238, 0.28);
+
+  box-shadow:
+    0 48px 125px
+    rgba(0, 0, 0, 0.52),
+
+    0 0 80px
+    rgba(34, 211, 238, 0.055),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.09);
+}
+
+
+/* =========================================================
+   FEATURE GLOW
+   ========================================================= */
+
+.feature-glow {
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  top: -300px;
+  left: 10%;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(34, 211, 238, 0.18),
+      rgba(59, 130, 246, 0.07) 40%,
+      transparent 72%
+    );
+
+  filter:
+    blur(24px);
+
+  pointer-events: none;
+
+  animation:
+    featureGlowPulse
+    6s
+    ease-in-out
+    infinite;
+}
+
+
+/* =========================================================
+   FEATURE ICON
+   ========================================================= */
+
+.feature-icon {
+  position: relative;
+
+  width: 84px;
+  height: 84px;
+
+  display: grid;
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(34, 211, 238, 0.28);
+
+  border-radius: 25px;
+
+  color: #22d3ee;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(34, 211, 238, 0.13),
+      rgba(59, 130, 246, 0.035)
+    );
+
+  box-shadow:
+    0 18px 40px
+    rgba(0, 0, 0, 0.32),
+
+    0 0 40px
+    rgba(34, 211, 238, 0.075),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.09);
+
+  transition:
+    transform 0.5s
+    cubic-bezier(0.22, 1, 0.36, 1),
+
+    border-color 0.4s ease,
+
+    box-shadow 0.4s ease;
+}
+
+
+.feature-icon::before {
+  content: "";
+
+  position: absolute;
+
+  inset: -7px;
+
+  border:
+    1px solid
+    rgba(34, 211, 238, 0.07);
+
+  border-radius: 30px;
+
+  opacity: 0;
+
+  transition:
+    opacity 0.4s ease;
+}
+
+
+.academic-feature:hover
+.feature-icon {
+  transform:
+    rotate(-6deg)
+    scale(1.08);
+
+  border-color:
+    rgba(34, 211, 238, 0.65);
+
+  box-shadow:
+    0 22px 45px
+    rgba(0, 0, 0, 0.35),
+
+    0 0 48px
+    rgba(34, 211, 238, 0.13),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.12);
+}
+
+
+.academic-feature:hover
+.feature-icon::before {
+  opacity: 1;
+}
+
+
+/* =========================================================
+   FEATURE CONTENT
+   ========================================================= */
+
+.feature-content {
+  position: relative;
+  z-index: 2;
+}
+
+
+.feature-label {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #22d3ee;
+
+  font-size: 8px;
+  font-weight: 950;
+
+  letter-spacing: 0.28em;
+
+  text-transform: uppercase;
+}
+
+
+.feature-label::before {
+  content: "";
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #34d399;
+
+  box-shadow:
+    0 0 12px
+    rgba(52, 211, 153, 0.8);
+}
+
+
+.feature-content h3 {
+  margin:
+    18px 0
+    15px;
+
+  color: #f8fafc;
+
+  font-size:
+    clamp(
+      30px,
+      4vw,
+      54px
+    );
+
+  font-weight: 850;
+
+  letter-spacing: -0.06em;
+
+  line-height: 0.96;
+
+  text-shadow:
+    0 8px 35px
+    rgba(0, 0, 0, 0.30);
+}
+
+
+.feature-content p {
+  max-width: 680px;
+
+  margin: 0;
+
+  color: #8b9caf;
+
+  font-size: 13px;
+
+  line-height: 1.85;
+}
+
+
+/* =========================================================
+   FEATURE LINE
+   ========================================================= */
+
+.feature-line {
+  width: 100%;
+  height: 1px;
+
+  margin-top: 30px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(59, 130, 246, 0.8),
+      rgba(34, 211, 238, 0.7),
+      rgba(167, 139, 250, 0.55),
+      transparent
+    );
+
+  opacity: 0.65;
+}
+
+
+.feature-line span {
+  display: block;
+
+  width: 120px;
+  height: 2px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #22d3ee,
+      #a78bfa,
+      transparent
+    );
+
+  filter:
+    blur(1px);
+
+  animation:
+    featureScanner
+    4s
+    ease-in-out
+    infinite;
+}
+
+
+/* =========================================================
+   FEATURE NUMBER
+   ========================================================= */
+
+.feature-number {
+  position: relative;
+
+  align-self: flex-start;
+
+  color: #facc15;
+
+  font-size: 12px;
+  font-weight: 950;
+
+  letter-spacing: 0.22em;
+
+  text-shadow:
+    0 0 18px
+    rgba(250, 204, 21, 0.18);
+}
+
+
+/* =========================================================
+   FEATURE ARROW
+   ========================================================= */
+
+.feature-arrow {
+  position: absolute;
+
+  right: 30px;
+  bottom: 28px;
+
+  width: 44px;
+  height: 44px;
+
+  display: grid;
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(167, 139, 250, 0.23);
+
+  border-radius: 50%;
+
+  color: #a78bfa;
+
+  background:
+    rgba(167, 139, 250, 0.035);
+
+  box-shadow:
+    inset 0 1px
+    rgba(255, 255, 255, 0.06);
+
+  transition:
+    transform 0.4s
+    cubic-bezier(0.22, 1, 0.36, 1),
+
+    border-color 0.35s ease,
+
+    background 0.35s ease,
+
+    box-shadow 0.35s ease;
+}
+
+
+.academic-feature:hover
+.feature-arrow {
+  transform:
+    translate(5px, -5px)
+    scale(1.05);
+
+  border-color:
+    rgba(167, 139, 250, 0.65);
+
+  background:
+    rgba(167, 139, 250, 0.09);
+
+  box-shadow:
+    0 0 30px
+    rgba(167, 139, 250, 0.08);
+}
+
+
+/* =========================================================
+   COLLECTION
+   ========================================================= */
+
+.academic-collection {
+  position: relative;
+
+  margin-top: 110px;
+}
+
+
+/* =========================================================
+   COLLECTION HEADER
+   ========================================================= */
+
+.collection-heading {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 28px;
+}
+
+
+.collection-heading > span {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #64748b;
+
+  font-size: 9px;
+  font-weight: 950;
+
+  letter-spacing: 0.30em;
+
+  text-transform: uppercase;
+}
+
+
+.collection-heading > span::before {
+  content: "";
+
+  width: 24px;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #3b82f6,
+      transparent
+    );
+}
+
+
+.collection-heading > div {
+  display: flex;
+
+  gap: 6px;
+
+  align-items: center;
+}
+
+
+.collection-heading i {
+  display: block;
+
+  width: 23px;
+  height: 2px;
+
+  border-radius: 999px;
+
+  background: #3b82f6;
+
+  opacity: 0.5;
+}
+
+
+.collection-heading i:nth-child(2) {
+  background: #22d3ee;
+}
+
+
+.collection-heading i:nth-child(3) {
+  background: #a78bfa;
+}
+
+
+.collection-heading i:nth-child(4) {
+  background: #facc15;
+}
+
+
+/* =========================================================
+   CARDS GRID
+   ========================================================= */
+
+.academic-cards {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      4,
+      minmax(0, 1fr)
+    );
+
+  gap: 18px;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.academic-card {
+  position: relative;
+
+  min-height: 330px;
+
+  padding: 26px;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.075);
+
+  border-radius: 27px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.047),
+      rgba(255, 255, 255, 0.008)
+    ),
+    rgba(3, 8, 15, 0.76);
+
+  backdrop-filter:
+    blur(24px)
+    saturate(130%);
+
+  -webkit-backdrop-filter:
+    blur(24px)
+    saturate(130%);
+
+  box-shadow:
+    0 28px 70px
+    rgba(0, 0, 0, 0.34),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.05);
+
+  transition:
+    transform 0.5s
+    cubic-bezier(0.22, 1, 0.36, 1),
+
+    border-color 0.4s ease,
+
+    box-shadow 0.4s ease;
+}
+
+
+/* =========================================================
+   CARD LIGHT
+   ========================================================= */
+
+.academic-card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  top: -100px;
+  right: -80px;
+
+  border-radius: 50%;
+
+  filter: blur(30px);
+
+  opacity: 0.12;
+
+  pointer-events: none;
+}
+
+
+.theme-violet::after {
+  background: #a78bfa;
+}
+
+
+.theme-orange::after {
+  background: #facc15;
+}
+
+
+.theme-green::after {
+  background: #34d399;
+}
+
+
+.theme-pink::after {
+  background: #22d3ee;
+}
+
+
+/* =========================================================
+   CARD HOVER
+   ========================================================= */
+
+.academic-card:hover {
+  transform:
+    translateY(-11px)
+    scale(1.015);
+
+  box-shadow:
+    0 42px 95px
+    rgba(0, 0, 0, 0.47),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.09);
+}
+
+
+.theme-violet:hover {
+  border-color:
+    rgba(167, 139, 250, 0.42);
+}
+
+
+.theme-orange:hover {
+  border-color:
+    rgba(250, 204, 21, 0.42);
+}
+
+
+.theme-green:hover {
+  border-color:
+    rgba(52, 211, 153, 0.42);
+}
+
+
+.theme-pink:hover {
+  border-color:
+    rgba(34, 211, 238, 0.42);
+}
+
+
+/* =========================================================
+   CARD TOP LINE
+   ========================================================= */
+
+.theme-violet::before,
+.theme-orange::before,
+.theme-green::before,
+.theme-pink::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 10%;
+  right: 10%;
+
+  height: 1px;
+
+  opacity: 0.9;
+}
+
+
+.theme-violet::before {
+  background: #a78bfa;
+
+  box-shadow:
+    0 0 20px
+    rgba(167, 139, 250, 0.72);
+}
+
+
+.theme-orange::before {
+  background: #facc15;
+
+  box-shadow:
+    0 0 20px
+    rgba(250, 204, 21, 0.65);
+}
+
+
+.theme-green::before {
+  background: #34d399;
+
+  box-shadow:
+    0 0 20px
+    rgba(52, 211, 153, 0.65);
+}
+
+
+.theme-pink::before {
+  background: #22d3ee;
+
+  box-shadow:
+    0 0 20px
+    rgba(34, 211, 238, 0.65);
+}
+
+
+/* =========================================================
+   CARD BORDER
+   ========================================================= */
+
+.card-border {
+  position: absolute;
+
+  inset: 0;
+
+  border:
+    1px solid
+    transparent;
+
+  border-radius: inherit;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   CARD TOP
+   ========================================================= */
+
+.card-top {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.card-number {
+  color: #59687a;
+
+  font-size: 8px;
+  font-weight: 950;
+
+  letter-spacing: 0.22em;
+}
+
+
+/* =========================================================
+   CARD ICON
+   ========================================================= */
+
+.card-icon {
+  width: 45px;
+  height: 45px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255, 255, 255, 0.035);
+
+  box-shadow:
+    inset 0 1px
+    rgba(255, 255, 255, 0.055);
+
+  transition:
+    transform 0.45s
+    cubic-bezier(0.22, 1, 0.36, 1),
+
+    box-shadow 0.35s ease;
+}
+
+
+.academic-card:hover
+.card-icon {
+  transform:
+    rotate(-7deg)
+    scale(1.1);
+}
+
+
+.theme-violet .card-icon {
+  color: #a78bfa;
+
+  border:
+    1px solid
+    rgba(167, 139, 250, 0.22);
+}
+
+
+.theme-orange .card-icon {
+  color: #facc15;
+
+  border:
+    1px solid
+    rgba(250, 204, 21, 0.22);
+}
+
+
+.theme-green .card-icon {
+  color: #34d399;
+
+  border:
+    1px solid
+    rgba(52, 211, 153, 0.22);
+}
+
+
+.theme-pink .card-icon {
+  color: #22d3ee;
+
+  border:
+    1px solid
+    rgba(34, 211, 238, 0.22);
+}
+
+
+/* =========================================================
+   CARD BODY
+   ========================================================= */
+
+.card-body {
+  position: relative;
+
+  z-index: 2;
+
+  margin-top: 47px;
+}
+
+
+.card-label {
+  font-size: 8px;
+  font-weight: 950;
+
+  letter-spacing: 0.25em;
+
+  text-transform: uppercase;
+}
+
+
+.theme-violet .card-label {
+  color: #a78bfa;
+}
+
+
+.theme-orange .card-label {
+  color: #facc15;
+}
+
+
+.theme-green .card-label {
+  color: #34d399;
+}
+
+
+.theme-pink .card-label {
+  color: #22d3ee;
+}
+
+
+/* =========================================================
+   CARD TITLE
+   ========================================================= */
+
+.card-body h3 {
+  margin:
+    14px 0
+    13px;
+
+  color: #f8fafc;
+
+  font-size: 21px;
+  font-weight: 850;
+
+  letter-spacing: -0.04em;
+
+  line-height: 1.06;
+}
+
+
+/* =========================================================
+   CARD TEXT
+   ========================================================= */
+
+.card-body p {
+  margin: 0;
+
+  color: #728398;
+
+  font-size: 11px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   CARD BOTTOM
+   ========================================================= */
+
+.card-bottom {
+  position: absolute;
+
+  left: 26px;
+  right: 26px;
+  bottom: 23px;
+
+  z-index: 3;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.card-bottom span {
+  width: 45px;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      currentColor,
+      transparent
+    );
+
+  opacity: 0.55;
+}
+
+
+.card-bottom svg {
+  transition:
+    transform 0.35s ease;
+}
+
+
+.academic-card:hover
+.card-bottom svg {
+  transform:
+    translate(3px, -3px);
+}
+
+
+.theme-violet .card-bottom {
+  color: #a78bfa;
+}
+
+
+.theme-orange .card-bottom {
+  color: #facc15;
+}
+
+
+.theme-green .card-bottom {
+  color: #34d399;
+}
+
+
+.theme-pink .card-bottom {
+  color: #22d3ee;
+}
+
+
+/* =========================================================
+   PHILOSOPHY
+   ========================================================= */
+
+.academic-philosophy {
+  position: relative;
+
+  isolation: isolate;
+
+  width: 100%;
+
+  margin-top: 88px;
+
+  padding: 34px 36px;
+
+  display: grid;
+
+  grid-template-columns:
+    auto
+    minmax(120px, 1fr)
+    auto;
+
+  align-items: center;
+
+  gap: 34px;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.095);
+
+  border-radius: 28px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(59, 130, 246, 0.075),
+      rgba(34, 211, 238, 0.035) 32%,
+      rgba(167, 139, 250, 0.045) 64%,
+      rgba(52, 211, 153, 0.025)
+    ),
+    rgba(4, 9, 17, 0.86);
+
+  backdrop-filter:
+    blur(26px)
+    saturate(140%);
+
+  -webkit-backdrop-filter:
+    blur(26px)
+    saturate(140%);
+
+  box-shadow:
+    0 32px 90px
+    rgba(0, 0, 0, 0.42),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.06);
+
+  transition:
+    transform 0.5s
+    cubic-bezier(0.22, 1, 0.36, 1),
+
+    border-color 0.4s ease,
+
+    box-shadow 0.4s ease;
+}
+
+
+/* =========================================================
+   PHILOSOPHY AURA
+   ========================================================= */
+
+.academic-philosophy::before {
+  content: "";
+
+  position: absolute;
+
+  z-index: -1;
+
+  width: 500px;
+  height: 240px;
+
+  left: 15%;
+  top: -190px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(34, 211, 238, 0.14),
+      rgba(167, 139, 250, 0.075) 40%,
+      transparent 72%
+    );
+
+  filter:
+    blur(35px);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   PHILOSOPHY COLOR BAR
+   ========================================================= */
+
+.academic-philosophy::after {
+  content: "";
+
+  position: absolute;
+
+  left: -20%;
+  top: 0;
+
+  width: 140%;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #3b82f6,
+      #22d3ee,
+      #a78bfa,
+      #facc15,
+      #34d399,
+      transparent
+    );
+
+  background-size: 200% 100%;
+
+  box-shadow:
+    0 0 15px
+    rgba(34, 211, 238, 0.55),
+
+    0 0 30px
+    rgba(167, 139, 250, 0.20);
+
+  animation:
+    philosophyColorFlow
+    5s
+    linear
+    infinite;
+}
+
+
+/* =========================================================
+   PHILOSOPHY LEFT
+   ========================================================= */
+
+.philosophy-left {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  min-width: max-content;
+}
+
+
+.philosophy-left > span {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #22d3ee;
+
+  font-size: 8px;
+  font-weight: 950;
+
+  letter-spacing: 0.29em;
+
+  text-transform: uppercase;
+}
+
+
+.philosophy-left > span::before {
+  content: "";
+
+  width: 7px;
+  height: 7px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #34d399;
+
+  box-shadow:
+    0 0 0 4px
+    rgba(52, 211, 153, 0.07),
+
+    0 0 17px
+    rgba(52, 211, 153, 0.85);
+
+  animation:
+    philosophyPulse
+    2.2s
+    ease-in-out
+    infinite;
+}
+
+
+/* =========================================================
+   PHILOSOPHY TEXT
+   ========================================================= */
+
+.philosophy-left strong {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin: 0;
+
+  font-size:
+    clamp(
+      16px,
+      1.6vw,
+      23px
+    );
+
+  font-weight: 950;
+
+  letter-spacing: 0.075em;
+
+  line-height: 1;
+
+  white-space: nowrap;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ffffff,
+      #dbeafe 18%,
+      #60a5fa 38%,
+      #22d3ee 56%,
+      #a78bfa 76%,
+      #facc15 100%
+    );
+
+  background-size: 190% 100%;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+
+  animation:
+    philosophyTextFlow
+    6s
+    ease-in-out
+    infinite;
+}
+
+
+.philosophy-left strong b {
+  font-size: 20px;
+
+  font-weight: 500;
+
+  -webkit-text-fill-color: #3b82f6;
+
+  transition:
+    transform 0.35s ease;
+}
+
+
+.philosophy-left strong b:nth-of-type(1) {
+  -webkit-text-fill-color: #22d3ee;
+
+  filter:
+    drop-shadow(
+      0 0 8px
+      rgba(34, 211, 238, 0.50)
+    );
+}
+
+
+.philosophy-left strong b:nth-of-type(2) {
+  -webkit-text-fill-color: #a78bfa;
+
+  filter:
+    drop-shadow(
+      0 0 8px
+      rgba(167, 139, 250, 0.50)
+    );
+}
+
+
+/* =========================================================
+   PHILOSOPHY LINE
+   ========================================================= */
+
+.philosophy-line {
+  position: relative;
+
+  width: 100%;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(59, 130, 246, 0.35),
+      rgba(34, 211, 238, 0.82),
+      rgba(167, 139, 250, 0.68),
+      rgba(250, 204, 21, 0.35),
+      transparent
+    );
+
+  box-shadow:
+    0 0 13px
+    rgba(34, 211, 238, 0.17);
+}
+
+
+/* =========================================================
+   SCANNING LIGHT
+   ========================================================= */
+
+.philosophy-line::before {
+  content: "";
+
+  position: absolute;
+
+  top: -2px;
+  left: -10%;
+
+  width: 75px;
+  height: 5px;
+
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #22d3ee,
+      #a78bfa,
+      transparent
+    );
+
+  filter:
+    blur(2px);
+
+  opacity: 0.9;
+
+  animation:
+    philosophyScanner
+    3.8s
+    ease-in-out
+    infinite;
+}
+
+
+/* =========================================================
+   INDEX 04
+   ========================================================= */
+
+.philosophy-index {
+  position: relative;
+
+  width: 66px;
+  height: 66px;
+
+  display: grid;
+
+  place-items: center;
+
+  border:
+    1px solid
+    rgba(250, 204, 21, 0.32);
+
+  border-radius: 19px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(250, 204, 21, 0.095),
+      rgba(59, 130, 246, 0.035),
+      rgba(52, 211, 153, 0.025)
+    );
+
+  color: #facc15;
+
+  font-size: 13px;
+  font-weight: 950;
+
+  letter-spacing: 0.17em;
+
+  box-shadow:
+    0 14px 32px
+    rgba(0, 0, 0, 0.32),
+
+    0 0 28px
+    rgba(250, 204, 21, 0.05),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.08);
+
+  transition:
+    transform 0.45s
+    cubic-bezier(0.22, 1, 0.36, 1),
+
+    border-color 0.4s ease,
+
+    box-shadow 0.4s ease;
+}
+
+
+/* =========================================================
+   INDEX INNER FRAME
+   ========================================================= */
+
+.philosophy-index::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 7px;
+
+  border:
+    1px solid
+    rgba(250, 204, 21, 0.085);
+
+  border-radius: 14px;
+}
+
+
+/* =========================================================
+   INDEX CORNER
+   ========================================================= */
+
+.philosophy-index::after {
+  content: "";
+
+  position: absolute;
+
+  top: -1px;
+  left: -1px;
+
+  width: 14px;
+  height: 14px;
+
+  border-top:
+    2px solid
+    #34d399;
+
+  border-left:
+    2px solid
+    #34d399;
+
+  border-radius:
+    7px 0 0 0;
+
+  filter:
+    drop-shadow(
+      0 0 6px
+      rgba(52, 211, 153, 0.60)
+    );
+}
+
+
+/* =========================================================
+   PHILOSOPHY HOVER
+   ========================================================= */
+
+.academic-philosophy:hover {
+  transform:
+    translateY(-6px);
+
+  border-color:
+    rgba(34, 211, 238, 0.30);
+
+  box-shadow:
+    0 42px 110px
+    rgba(0, 0, 0, 0.48),
+
+    0 0 65px
+    rgba(34, 211, 238, 0.06),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.08);
+}
+
+
+.academic-philosophy:hover
+.philosophy-index {
+  transform:
+    translateY(-5px)
+    rotate(3deg)
+    scale(1.05);
+
+  border-color:
+    rgba(250, 204, 21, 0.68);
+
+  box-shadow:
+    0 20px 40px
+    rgba(0, 0, 0, 0.34),
+
+    0 0 40px
+    rgba(250, 204, 21, 0.13),
+
+    inset 0 1px
+    rgba(255, 255, 255, 0.09);
+}
+
+
+.academic-philosophy:hover
+.philosophy-left strong b:nth-of-type(1) {
+  transform:
+    translateX(5px);
+}
+
+
+.academic-philosophy:hover
+.philosophy-left strong b:nth-of-type(2) {
+  transform:
+    translateX(5px);
+}
+
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+@keyframes academicTitleFlow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+
+@keyframes academicGlowFloat {
+  0% {
+    transform:
+      translate3d(0, 0, 0)
+      scale(0.95);
+  }
+
+  50% {
+    transform:
+      translate3d(25px, -18px, 0)
+      scale(1.04);
+  }
+
+  100% {
+    transform:
+      translate3d(-15px, 25px, 0)
+      scale(0.98);
+  }
+}
+
+
+@keyframes featureGlowPulse {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(0.95);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+
+@keyframes featureScanner {
+  0% {
+    transform: translateX(-140px);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateX(650px);
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 0.4;
+  }
+
+  100% {
+    transform: translateX(900px);
+    opacity: 0;
+  }
+}
+
+
+@keyframes philosophyColorFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+
+@keyframes philosophyTextFlow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+
+@keyframes philosophyScanner {
+  0% {
+    left: -10%;
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  50% {
+    left: 50%;
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 0.5;
+  }
+
+  100% {
+    left: 110%;
+    opacity: 0;
+  }
+}
+
+
+@keyframes philosophyPulse {
+  0%,
+  100% {
+    transform: scale(0.8);
+    opacity: 0.55;
+  }
+
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   LARGE TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .academics-container {
+    width:
+      min(
+        calc(100% - 46px),
+        920px
+      );
+  }
+
+  .academic-cards {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+  .academic-feature {
+    grid-template-columns:
+      85px
+      minmax(0, 1fr)
+      auto;
+
+    padding: 42px;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 820px) {
+
+  .academics-container {
+    padding:
+      95px
+      0
+      90px;
+  }
+
+  .academics-header {
+    margin-bottom: 75px;
+  }
+
+  .academic-feature {
+    grid-template-columns:
+      75px
+      minmax(0, 1fr)
+      auto;
+
+    gap: 25px;
+
+    padding: 36px;
+  }
+
+  .feature-icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .feature-content h3 {
+    font-size: 37px;
+  }
+
+  .academic-card {
+    min-height: 310px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .academics-section {
+    min-height: auto;
+  }
+
+  .academics-container {
+    width:
+      calc(100% - 28px);
+
+    padding:
+      75px
+      0
+      78px;
+  }
+
+  .academics-header {
+    margin-bottom: 62px;
+  }
+
+
+  /* TITLE */
+
+  .academics-title {
+    font-size:
+      clamp(
+        3.3rem,
+        17vw,
+        5.7rem
+      );
+
+    line-height: 0.82;
+  }
+
+
+  /* TAGLINE */
+
+  .academics-tagline {
+    flex-direction: column;
+
+    gap: 7px;
+
+    font-size: 10px;
+
+    letter-spacing: 0.08em;
+  }
+
+
+  .academics-description {
+    max-width: 92%;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+  }
+
+
+  /* FEATURE */
+
+  .academic-feature {
+    grid-template-columns: 1fr;
+
+    gap: 21px;
+
+    min-height: auto;
+
+    padding: 30px 24px;
+
+    border-radius: 26px;
+  }
+
+
+  .feature-icon {
+    width: 66px;
+    height: 66px;
+
+    border-radius: 19px;
+  }
+
+
+  .feature-content h3 {
+    font-size: 31px;
+
+    line-height: 0.98;
+  }
+
+
+  .feature-content p {
+    font-size: 11px;
+
+    line-height: 1.8;
+  }
+
+
+  .feature-number {
+    position: absolute;
+
+    top: 25px;
+    right: 24px;
+  }
+
+
+  .feature-arrow {
+    display: none;
+  }
+
+
+  /* COLLECTION */
+
+  .academic-collection {
+    margin-top: 72px;
+  }
+
+
+  .collection-heading {
+    margin-bottom: 22px;
+  }
+
+
+  .academic-cards {
+    grid-template-columns: 1fr;
+
+    gap: 14px;
+  }
+
+
+  .academic-card {
+    min-height: 280px;
+
+    padding: 23px;
+
+    border-radius: 23px;
+  }
+
+
+  .card-body {
+    margin-top: 36px;
+  }
+
+
+  .card-body h3 {
+    font-size: 20px;
+  }
+
+
+  .card-body p {
+    font-size: 11px;
+  }
+
+
+  /* PHILOSOPHY */
+
+  .academic-philosophy {
+    margin-top: 60px;
+
+    padding:
+      23px
+      19px;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      auto;
+
+    gap: 18px;
+
+    border-radius: 22px;
+  }
+
+
+  .philosophy-left {
+    min-width: 0;
+  }
+
+
+  .philosophy-left > span {
+    font-size: 7px;
+
+    letter-spacing: 0.19em;
+  }
+
+
+  .philosophy-left strong {
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    font-size: 13px;
+
+    line-height: 1.45;
+
+    white-space: normal;
+  }
+
+
+  .philosophy-left strong b {
+    font-size: 14px;
+  }
+
+
+  .philosophy-line {
+    grid-column: 1 / -1;
+
+    grid-row: 2;
+
+    margin-top: 2px;
+  }
+
+
+  .philosophy-index {
+    width: 51px;
+    height: 51px;
+
+    border-radius: 15px;
+
+    font-size: 10px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .academics-container {
+    width:
+      calc(100% - 22px);
+  }
+
+
+  .academics-title {
+    font-size:
+      3.15rem;
+  }
+
+
+  .academic-feature {
+    padding:
+      26px
+      19px;
+  }
+
+
+  .feature-content h3 {
+    font-size:
+      27px;
+  }
+
+
+  .academic-card {
+    min-height:
+      275px;
+  }
+
+
+  .academic-philosophy {
+    padding:
+      20px
+      15px;
+  }
+
+
+  .philosophy-left > span {
+    font-size: 6px;
+  }
+
+
+  .philosophy-left strong {
+    font-size: 11px;
+
+    gap: 5px;
+  }
+
+
+  .philosophy-index {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+
+/* =========================================================
+   EXTRA SMALL
+   ========================================================= */
+
+@media (max-width: 340px) {
+
+  .academics-title {
+    font-size:
+      2.75rem;
+  }
+
+
+  .academics-eyebrow {
+    font-size: 7px;
+
+    letter-spacing: 0.27em;
+  }
+
+
+  .academic-feature {
+    padding:
+      22px
+      16px;
+  }
+
+
+  .feature-content h3 {
+    font-size:
+      24px;
+  }
+
+
+  .academic-card {
+    padding:
+      20px;
+  }
+
+
+  .academic-philosophy {
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .philosophy-index {
+    display: none;
+  }
+
+
+  .philosophy-line {
+    grid-column:
+      1;
+  }
+}
+
+
+/* =========================================================
+   FOCUS ACCESSIBILITY
+   ========================================================= */
+
+.academics-section
+button:focus-visible,
+.academics-section
+a:focus-visible {
+
+  outline:
+    2px solid
+    #22d3ee;
+
+  outline-offset:
+    4px;
+
+  border-radius:
+    6px;
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .academics-section *,
+  .academics-section *::before,
+  .academics-section *::after {
+
+    animation:
+      none !important;
+
+    transition:
+      none !important;
+
+    scroll-behavior:
+      auto !important;
+  }
+}
