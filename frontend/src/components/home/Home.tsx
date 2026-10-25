@@ -17,6 +17,7 @@ import {
 // @ts-expect-error CSS side-effect imports are not typed by TypeScript.
 import "./Home.css";
 import Academics from "../academics/Academics";
+import Roles from "../roles/Roles";
 
 type NavItem = {
   label: string;
@@ -450,6 +451,7 @@ function Home() {
       <Skills />
       <Projects />
       <Academics/>
+       <Roles/>
     </main>
   );
 }
